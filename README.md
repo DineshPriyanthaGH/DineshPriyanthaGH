@@ -37,9 +37,6 @@ I'm a **Full-Stack Developer** and **DevOps Enthusiast** passionate about crafti
 </div>
 <br>
 
-<div align="center">
-  <img width="70%" src="https://github-readme-activity-graph.vercel.app/graph?username=DineshPriyanthaGH&custom_title=Dinesh's%20Contribution%20Graph&theme=dracula&hide_border=true" />
-</div>
 <br>
 
  
