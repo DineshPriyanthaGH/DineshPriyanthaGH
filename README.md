@@ -27,8 +27,8 @@ I'm a **Full-Stack Developer** and **DevOps Enthusiast** passionate about crafti
 </p>
 
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=DineshPriyanthaGH&show_icons=true&theme=dracula&hide_title=false&count_private=true" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=DineshPriyanthaGH&theme=dracula" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=DineshPriyanthaGH&show_icons=true&theme=dracula&hide_title=false&count_private=true" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=DineshPriyanthaGH&theme=dracula" />
 </div>
 <br>
 
